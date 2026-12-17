@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="floppy" viewBox="0 0 13 13">
+    <path fill="currentColor"
+      d="M0 0h11v1H0z M0 1h1v1H0z M2 1h1v1H2z M7 1h1v1H7z M9 1h1v1H9z M11 1h1v1H11z M0 2h1v1H0z M2
+         2h1v1H2z M7 2h1v1H7z M9 2h1v1H9z M12 2h1v1H12z M0 3h1v1H0z M2 3h1v1H2z M7 3h1v1H7z M9
+         3h1v1H9z M12 3h1v1H12z M0 4h1v1H0z M2 4h8v1H2z M12 4h1v1H12z M0 5h1v1H0z M12 5h1v1H12z M0
+         6h1v1H0z M12 6h1v1H12z M0 7h1v1H0z M2 7h9v1H2z M12 7h1v1H12z M0 8h1v1H0z M2 8h1v1H2z M10
+         8h1v1H10z M12 8h1v1H12z M0 9h1v1H0z M2 9h1v1H2z M10 9h1v1H10z M12 9h1v1H12z M0 10h1v1H0z M2
+         10h1v1H2z M10 10h1v1H10z M12 10h1v1H12z M0 11h1v1H0z M2 11h1v1H2z M10 11h1v1H10z M12
+         11h1v1H12z M0 12h13v1H0z" />
+  </symbol>
+</svg>
